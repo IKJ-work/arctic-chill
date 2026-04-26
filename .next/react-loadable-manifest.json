@@ -1,21 +1,20 @@
 {
   "components/ACScrollAnimation.tsx -> gsap": {
-    "id": 9582,
+    "id": "components/ACScrollAnimation.tsx -> gsap",
     "files": [
-      "static/chunks/c15bf2b0.23a5a0462458f99a.js",
-      "static/chunks/582.fa60e494460dae2e.js"
+      "static/chunks/_app-pages-browser_node_modules_gsap_index_js.js"
     ]
   },
   "components/ACScrollAnimation.tsx -> gsap/ScrollTrigger": {
-    "id": 1204,
+    "id": "components/ACScrollAnimation.tsx -> gsap/ScrollTrigger",
     "files": [
-      "static/chunks/204.5e3eafd64af0d966.js"
+      "static/chunks/_app-pages-browser_node_modules_gsap_ScrollTrigger_js.js"
     ]
   },
   "components/ACScrollAnimation.tsx -> lenis": {
-    "id": 4108,
+    "id": "components/ACScrollAnimation.tsx -> lenis",
     "files": [
-      "static/chunks/108.178b341a7c187227.js"
+      "static/chunks/_app-pages-browser_node_modules_lenis_dist_lenis_mjs.js"
     ]
   }
 }

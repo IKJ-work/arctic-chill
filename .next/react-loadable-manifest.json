@@ -1,0 +1,21 @@
+{
+  "components/ACScrollAnimation.tsx -> gsap": {
+    "id": 9582,
+    "files": [
+      "static/chunks/c15bf2b0.23a5a0462458f99a.js",
+      "static/chunks/582.fa60e494460dae2e.js"
+    ]
+  },
+  "components/ACScrollAnimation.tsx -> gsap/ScrollTrigger": {
+    "id": 1204,
+    "files": [
+      "static/chunks/204.5e3eafd64af0d966.js"
+    ]
+  },
+  "components/ACScrollAnimation.tsx -> lenis": {
+    "id": 4108,
+    "files": [
+      "static/chunks/108.178b341a7c187227.js"
+    ]
+  }
+}
